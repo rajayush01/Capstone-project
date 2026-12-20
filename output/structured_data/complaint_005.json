@@ -1,0 +1,15 @@
+{
+  "source_file": "complaint_005.txt",
+  "extracted": {
+    "customer_name": "Sneha Kulkarni",
+    "email": "sneha.k@example.com",
+    "phone_number": null,
+    "complaint_category": "Service Quality",
+    "issue_description": "The customer shared positive feedback about the delivery, packaging, and support chat, and asked an inquiry about extending the product warranty.",
+    "resolution_provided": null,
+    "complaint": "No",
+    "escalation_required": "No",
+    "supporting_document_available": "No",
+    "case_status": "Not a Complaint"
+  }
+}

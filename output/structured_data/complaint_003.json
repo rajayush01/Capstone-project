@@ -1,0 +1,15 @@
+{
+  "source_file": "complaint_003.txt",
+  "extracted": {
+    "customer_name": "Anita Desai",
+    "email": null,
+    "phone_number": "90000 11122",
+    "complaint_category": "Technical Support",
+    "issue_description": "Anita Desai reports that her NovaConnect broadband goes down every evening for 2-3 hours for the last 3 days, affecting her work from home.",
+    "resolution_provided": "A technician visit was booked for 18 Nov.",
+    "complaint": "Yes",
+    "escalation_required": "No",
+    "supporting_document_available": "No",
+    "case_status": "In Progress"
+  }
+}

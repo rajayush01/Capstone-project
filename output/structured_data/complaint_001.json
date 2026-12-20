@@ -1,0 +1,15 @@
+{
+  "source_file": "complaint_001.pdf",
+  "extracted": {
+    "customer_name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "phone_number": "+91 98765 43210",
+    "complaint_category": "Delivery Issue",
+    "issue_description": "The laptop ordered on 20 Oct 2026 arrived seven days late on 3 Nov, causing the customer to miss a work deadline.",
+    "resolution_provided": "Agent apologised and refunded the shipping charge of Rs 499 to the original payment method on 5 Nov.",
+    "complaint": "Yes",
+    "escalation_required": "No",
+    "supporting_document_available": "Yes",
+    "case_status": "Resolved"
+  }
+}

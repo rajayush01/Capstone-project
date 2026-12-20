@@ -1,0 +1,15 @@
+{
+  "source_file": "complaint_002.pdf",
+  "extracted": {
+    "customer_name": "Rahul Verma",
+    "email": "rahul.verma@example.com",
+    "phone_number": "+91 91234 56780",
+    "complaint_category": "Billing & Payment",
+    "issue_description": "The customer was charged Rs 2,999 twice for the same plan on 12 Nov 2026 and is frustrated that the money has not been refunded.",
+    "resolution_provided": null,
+    "complaint": "Yes",
+    "escalation_required": "Yes",
+    "supporting_document_available": "Yes",
+    "case_status": "Escalated"
+  }
+}

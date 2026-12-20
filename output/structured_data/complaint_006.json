@@ -1,0 +1,15 @@
+{
+  "source_file": "complaint_006.pdf",
+  "extracted": {
+    "customer_name": "Mr. Fernandes",
+    "email": null,
+    "phone_number": "98 2222 3333",
+    "complaint_category": "Technical Support",
+    "issue_description": "The customer's app crashes at checkout for the third time this week, causing him to lose his cart each time. He tried clearing the cache, but it did not help.",
+    "resolution_provided": null,
+    "complaint": "Yes",
+    "escalation_required": "Yes",
+    "supporting_document_available": "No",
+    "case_status": "Open"
+  }
+}
